@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organiso - Handmade Natural Soaps</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sauf': '#8BC34A',
+                        'sauf-light': '#C5E1A5',
+                        'natural-green': '#4A7C59',
+                        'natural-green-light': '#6B9B7A',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .float-animation { animation: float 4s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
+        .product-card { transition: all 0.4s ease; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 25px 50px rgba(0,0,0,0.15); }
+        .whatsapp-btn { background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); transition: all 0.3s ease; }
+        .whatsapp-btn:hover { transform: scale(1.05); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4); }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+            <a href="#" class="block">
+                <img src="logo2.jpg" alt="Organiso Logo" class="h-14 md:h-16 w-auto">
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#products" class="text-gray-600 hover:text-natural-green transition">Products</a>
+                <a href="#benefits" class="text-gray-600 hover:text-natural-green transition">Benefits</a>
+                <a href="#about" class="text-gray-600 hover:text-natural-green transition">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-natural-green transition">Contact</a>
+            </div>
+            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Soap" target="_blank" class="whatsapp-btn text-white px-4 py-2 rounded-full flex items-center gap-1 text-sm">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                Order
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen bg-gradient-to-br from-sauf-light/30 to-white pt-20 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <span class="inline-block bg-sauf text-white px-4 py-2 rounded-full text-sm font-semibold mb-4">🌿 100% Handmade Natural Soaps</span>
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">Organiso<br><span class="text-natural-green">Handmade Soaps & Jams</span></h1>
+                <p class="text-lg text-gray-600 mt-4 max-w-lg">Made with Soap Base, Glycerine, Vitamin E & Anti Aging Serum. Perfect for all skin types to give a nice skin glow.</p>
+                <div class="flex flex-wrap gap-3 mt-4">
+                    <span class="bg-white/80 px-3 py-1 rounded-full text-sm text-gray-700 shadow-sm">🌿 100% Natural</span>
+                    <span class="bg-white/80 px-3 py-1 rounded-full text-sm text-gray-700 shadow-sm">✨ Vitamin E</span>
+                    <span class="bg-white/80 px-3 py-1 rounded-full text-sm text-gray-700 shadow-sm">🧴 Anti Aging</span>
+                </div>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="#products" class="bg-natural-green text-white px-8 py-4 rounded-full font-semibold hover:bg-natural-green-light transition">View Products</a>
+                    <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Soap" target="_blank" class="whatsapp-btn text-white px-8 py-4 rounded-full font-semibold flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        WhatsApp Order
+                    </a>
+                </div>
+            </div>
+            <div class="relative hidden md:block">
+                <div class="float-animation"><img src="product-1.png" alt="Organiso Soap" class="rounded-3xl shadow-2xl w-full max-w-md mx-auto"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-natural-green font-medium uppercase text-sm tracking-wider">Our Collection</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mt-2">Handmade Natural Soaps</h2>
+                <p class="text-gray-500 mt-2">@Organiso | @Organiso1995 | @Organis01995</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+
+                <!-- Product 1: Orange Soap Rs.350 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-1.png" alt="Orange Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-orange-400 text-white text-xs px-2 py-1 rounded-full font-bold">Brighten Skin</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Orange Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Brighten Complexion & Hyperpigmentation. Made with Orange Water, Vitamin E, Soap Base & Anti Aging Serum.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Orange%20Soap%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Cucumber Soap Rs.350 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-2.png" alt="Cucumber Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-green-400 text-white text-xs px-2 py-1 rounded-full font-bold">Cooling Effect</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Cucumber Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Cooling Effect & Irritated Skin. Made with Soap Base, Cucumber Water, Aloe Vera Gel, Vitamin E.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Cucumber%20Soap%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Saffron Soap Rs.500 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-3.png" alt="Saffron Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-yellow-500 text-white text-xs px-2 py-1 rounded-full font-bold">Anti Aging</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Saffron Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Reducing Signs of Aging. Made with Soap Base, Saffron, Rose Water, Aloe Vera Gel, Vitamin E.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 500</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Saffron%20Soap%20-%20Rs.%20500" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Aloe Vera Soap Rs.380 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-4.png" alt="Aloe Vera Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded-full font-bold">Anti Wrinkles</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Aloe Vera Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Wrinkles & Dark Spots. Made with Soap Base, Glycerine, Aloe Vera Gel, Vitamin E & Anti Aging Serum.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 380</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Aloe%20Vera%20Soap%20-%20Rs.%20380" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: Rose Soap Rs.400 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-5.jpeg" alt="Rose Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-pink-400 text-white text-xs px-2 py-1 rounded-full font-bold">Moisturizing</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Rose Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Gentle Cleansing & Deep Moisturization. Made with Soap Base, Rose Leaves Water, Vitamin E, Glycerine.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 400</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Rose%20Soap%20-%20Rs.%20400" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: Lemon Soap Rs.300 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-6.png" alt="Lemon Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-yellow-400 text-gray-900 text-xs px-2 py-1 rounded-full font-bold">Deep Cleansing</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Lemon Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Deep Cleansing & Oil Control. Made with Soap Base, Glycerine, Lemon Citrus, Vitamin E & Anti Aging Serum.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 300</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Lemon%20Soap%20-%20Rs.%20300" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7: Turmeric Soap Rs.350 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-7.jpeg" alt="Turmeric Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-yellow-600 text-white text-xs px-2 py-1 rounded-full font-bold">Skin Infections</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Turmeric Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Skin Infections & Hydrated Skin. Made with Soap Base, Turmeric, Honey, Vitamin E, Glycerine.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Turmeric%20Soap%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8: Charcoal Soap Rs.400 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="product-8.jfif" alt="Charcoal Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-gray-800 text-white text-xs px-2 py-1 rounded-full font-bold">Acne Control</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Charcoal Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Acne & Blackheads. Made with Soap Base, Glycerine, Charcoal Powder, Vitamin E, White Turmeric.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 400</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Charcoal%20Soap%20-%20Rs.%20400" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9: Neem Soap Rs.350 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 md:col-span-2 lg:col-span-1">
+                    <div class="relative">
+                        <img src="product-9.jfif" alt="Neem Soap" class="w-full h-40 md:h-48 object-cover">
+                        <span class="absolute top-2 left-2 bg-green-700 text-white text-xs px-2 py-1 rounded-full font-bold">Antibacterial</span>
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Neem Soap</h3>
+                        <p class="text-gray-500 text-xs mt-1 line-clamp-2">Antibacterial & Antifungal. Made with Soap Base, Margosa Water, Turmeric, Vitamin E, Glycerine.</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-natural-green font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Neem%20Soap%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jams Section -->
+    <section id="jams" class="py-16 bg-gradient-to-b from-orange-50 to-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-orange-500 font-medium uppercase text-sm tracking-wider">New Arrival</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mt-2">Handmade Natural Jams</h2>
+                <p class="text-gray-500 mt-2">100% Natural & Handmade - 250 Gram</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                
+                <!-- Jam 1: Orange Marmalade -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="Untitled design/1.png" alt="Orange Marmalade Jam" class="w-full h-auto object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Orange Marmalade Jam</h3>
+                        <p class="text-gray-500 text-xs mt-1">Handmade | 250 Gram</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-orange-500 font-bold text-base md:text-lg">Rs. 430</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Orange%20Marmalade%20Jam%20-%20Rs.%20430" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jam 2: Apple Jam -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="Untitled design/2.png" alt="Apple Jam" class="w-full h-auto object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Apple Jam</h3>
+                        <p class="text-gray-500 text-xs mt-1">Handmade | 250 Gram</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-orange-500 font-bold text-base md:text-lg">Rs. 500</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Apple%20Jam%20-%20Rs.%20500" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jam 3: Guava Jam -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="Untitled design/3.png" alt="Guava Jam" class="w-full h-auto object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Guava Jam</h3>
+                        <p class="text-gray-500 text-xs mt-1">Handmade | 250 Gram</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-orange-500 font-bold text-base md:text-lg">Rs. 450</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Guava%20Jam%20-%20Rs.%20450" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jam 4: Mix Fruit Jam -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="Untitled design/4.png" alt="Mix Fruit Jam" class="w-full h-auto object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Mix Fruit Jam</h3>
+                        <p class="text-gray-500 text-xs mt-1">Handmade | 250 Gram</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-orange-500 font-bold text-base md:text-lg">Rs. 500</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Mix%20Fruit%20Jam%20-%20Rs.%20500" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Handwash Section -->
+    <section id="handwash" class="py-16 bg-gradient-to-b from-blue-50 to-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-blue-500 font-medium uppercase text-sm tracking-wider">New Arrival</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mt-2">Handmade Natural Handwash</h2>
+                <p class="text-gray-500 mt-2">100% Natural & Handmade</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                
+                <!-- Handwash 1: Orange -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/1.jfif" alt="Orange Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Orange Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Vitamin C rich & refreshing</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 380</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Orange%20Handwash%20-%20Rs.%20380" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 2: Lemon -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/2.jfif" alt="Lemon Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Lemon Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Fresh & antibacterial</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Lemon%20Handwash%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 3: Charcoal -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/3.jfif" alt="Charcoal Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Charcoal Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Deep cleansing & detoxifying</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 450</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Charcoal%20Handwash%20-%20Rs.%20450" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 4: Saffron -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/4.jfif" alt="Saffron Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Saffron Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Premium & luxurious</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 500</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Saffron%20Handwash%20-%20Rs.%20500" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 5: Neem -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/5.jfif" alt="Neem Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Neem Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Antibacterial & antifungal</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 370</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Neem%20Handwash%20-%20Rs.%20370" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 6: Aloe Vera -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/6.jfif" alt="Aloe Vera Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Aloe Vera Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Moisturizing & healing</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 400</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Aloe%20Vera%20Handwash%20-%20Rs.%20400" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handwash 7: Cucumber -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="handwash/7.jfif" alt="Cucumber Handwash" class="w-full h-48 md:h-56 object-contain bg-white p-2">
+                    </div>
+                    <div class="p-3 md:p-4">
+                        <h3 class="font-bold text-gray-900 text-sm md:text-base">Cucumber Handwash</h3>
+                        <p class="text-gray-500 text-xs mt-1">Cooling & soothing</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-blue-500 font-bold text-base md:text-lg">Rs. 350</span>
+                            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Cucumber%20Handwash%20-%20Rs.%20350" target="_blank" class="whatsapp-btn text-white text-xs px-3 py-1.5 rounded-full">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section with Images -->
+    <section id="benefits" class="py-16 bg-gradient-to-b from-sauf-light/20 to-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-natural-green font-medium uppercase text-sm tracking-wider">Why Choose Us</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mt-2">Amazing Benefits</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="product-1.png" alt="Deep Cleansing" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Deep Cleansing</h3>
+                    <p class="text-gray-500 text-xs mt-1">Removes impurities & unclogs pores</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="product-2.png" alt="Natural Glow" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Natural Glow</h3>
+                    <p class="text-gray-500 text-xs mt-1">Reveals radiant & healthy skin</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="product-3.png" alt="Anti Aging" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Anti Aging</h3>
+                    <p class="text-gray-500 text-xs mt-1">Vitamin E & Anti Aging Serum</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="product-4.png" alt="All Skin Types" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">All Skin Types</h3>
+                    <p class="text-gray-500 text-xs mt-1">Gentle for sensitive skin too</p>
+                </div>
+                <!-- Jam Benefits -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="Untitled design/1.png" alt="100% Natural Jams" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">100% Natural Jams</h3>
+                    <p class="text-gray-500 text-xs mt-1">No preservatives, pure fruit taste</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="Untitled design/2.png" alt="Handmade Fresh" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Handmade Fresh</h3>
+                    <p class="text-gray-500 text-xs mt-1">Made with love & fresh fruits</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="Untitled design/3.png" alt="Rich in Vitamins" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Rich in Vitamins</h3>
+                    <p class="text-gray-500 text-xs mt-1">Healthy & nutritious for family</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden text-center p-4 hover:shadow-xl transition">
+                    <img src="Untitled design/4.png" alt="Perfect Taste" class="w-20 h-20 mx-auto rounded-lg object-contain mb-3 bg-gray-50 p-1">
+                    <h3 class="font-bold text-gray-900 text-sm">Perfect Taste</h3>
+                    <p class="text-gray-500 text-xs mt-1">Delicious with bread & parathas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div><img src="product-5.jpeg" alt="About Organiso" class="rounded-3xl shadow-xl w-full max-w-xs mx-auto"></div>
+                <div>
+                    <span class="text-natural-green font-medium uppercase text-sm tracking-wider">Our Story</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">About Organiso</h2>
+                    <p class="text-gray-600 leading-relaxed mb-4">Organiso Soap is made with a combination of Soap Base, Glycerine, Vitamin E that work together for perfect skin treatment. Its moderate contents soothe all skin types to give a nice skin glow.</p>
+                    <p class="text-gray-600 leading-relaxed mb-4">All our soaps contain Vitamin E & Anti Aging Serum for the best skincare experience. 100% Handmade with love!</p>
+                    <p class="text-gray-600 leading-relaxed mb-6"><span class="font-semibold text-orange-500">🍯 Organiso Jams:</span> We also make 100% natural handmade jams with fresh fruits. No preservatives, no artificial colors - just pure delicious taste! Available in Orange Marmalade, Apple, Guava & Mix Fruit flavors.</p>
+                    <div class="flex gap-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-natural-green">100%</div>
+                            <div class="text-gray-500 text-xs">Natural</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-natural-green">13+</div>
+                            <div class="text-gray-500 text-xs">Products</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-natural-green">1000+</div>
+                            <div class="text-gray-500 text-xs">Customers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-16 bg-gradient-to-br from-natural-green to-natural-green-light text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Order Your Favorite Soap Now!</h2>
+            <p class="text-white/90 text-lg mb-8">Contact us on WhatsApp for quick orders</p>
+            <a href="https://wa.me/923244550056?text=Hi,%20I%20want%20to%20order%20Organiso%20Soap" target="_blank" class="inline-flex items-center gap-3 bg-white text-natural-green px-8 py-4 rounded-full text-lg font-bold hover:bg-sauf-light transition shadow-2xl">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                Contact on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <p class="text-gray-400 text-sm mb-4">Handcrafted natural soaps made with Vitamin E & Anti Aging Serum. Perfect for all skin types.</p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/share/1BySuxbjag/" target="_blank" class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600 transition" title="Facebook">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/organiso1995?igsh=MXhkcHFpcDQwZTJwdg==&utm_source=ig_contact_invite" target="_blank" class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center hover:bg-pink-600 transition" title="Instagram">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@organiso1995" target="_blank" class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center hover:bg-black transition" title="TikTok">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#products" class="text-gray-400 hover:text-sauf transition">Products</a></li>
+                        <li><a href="#benefits" class="text-gray-400 hover:text-sauf transition">Benefits</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-sauf transition">About Us</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-sauf transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold mb-3">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-sauf flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            organiso1995@gmail.com
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-sauf flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                            WhatsApp: +92 324 4550056
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-4 h-4 text-sauf mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Manawala Stop, Bedian Road, Lahore Cantt
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Organiso. All rights reserved. Made with 💚</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            nav.classList.toggle('shadow-lg', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>
